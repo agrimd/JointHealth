@@ -1,6 +1,6 @@
-# Knee Osteoarthritis Landing Page
+# Joint Health - Modern Landing Page
 
-A modern, accessible website designed specifically for older adults to learn about knee osteoarthritis, its symptoms, treatment options, and lifestyle management strategies.
+A modern, accessible website designed specifically for older adults to learn about joint health, its symptoms, treatment options, and lifestyle management strategies.
 
 ## 🌟 Features
 
@@ -16,7 +16,7 @@ A modern, accessible website designed specifically for older adults to learn abo
 
 ### Content Sections
 - **Hero Section**: Clear introduction with call-to-action buttons
-- **About**: Comprehensive explanation of knee osteoarthritis with statistics
+- **About**: Comprehensive explanation of joint health with statistics
 - **Symptoms**: Six common symptoms with clear descriptions and icons
 - **Treatments**: Four treatment categories with detailed options
 - **Lifestyle**: Practical tips for daily management
@@ -26,8 +26,10 @@ A modern, accessible website designed specifically for older adults to learn abo
 - **Mobile Navigation**: Hamburger menu for mobile devices
 - **Smooth Scrolling**: Seamless navigation between sections
 - **Form Validation**: Contact form with email validation
-- **Animations**: Subtle animations that enhance user experience
+- **Enhanced Animations**: Dynamic visual effects and particle systems
 - **Scroll-to-Top**: Easy navigation back to the top
+- **Mouse Trail Effects**: Interactive cursor following
+- **3D Card Reveals**: Smooth entrance animations
 
 ## 🚀 Getting Started
 
@@ -42,22 +44,22 @@ A modern, accessible website designed specifically for older adults to learn abo
 
 ### File Structure
 ```
-knee-osteoarthritis-website/
+joint-health-website/
 ├── index.html          # Main HTML file
-├── styles.css          # CSS styling
-├── script.js           # JavaScript functionality
+├── styles.css          # CSS styling with enhanced animations
+├── script.js           # JavaScript functionality with dynamic effects
 └── README.md           # This file
 ```
 
 ## 🎨 Customization
 
-### Colors
+### Color Scheme
 The website uses a carefully selected color palette:
-- **Primary Blue**: #3498db (accessible and calming)
-- **Secondary Purple**: #667eea (gradient elements)
-- **Success Green**: #27ae60 (positive actions)
-- **Warning Red**: #e74c3c (important information)
-- **Text Colors**: High contrast for readability
+- **Primary Ocean Blue**: #1E5F74 (trust, depth, movement)
+- **Secondary Fresh Teal**: #4DA8A1 (renewal, energy, vitality)
+- **Accent Citrus Orange**: #F5A623 (energy, attention-grabbing)
+- **Background Soft Gray**: #F7F9FA (clean, professional)
+- **Text Slate Gray**: #2F2F2F (easy to read, friendly yet serious)
 
 ### Fonts
 - **Primary Font**: Inter (clean, modern, highly readable)
@@ -121,8 +123,8 @@ The website automatically adapts to different screen sizes:
 ## 🚀 Performance Features
 
 - **Optimized Images**: SVG icons and minimal graphics
-- **Efficient CSS**: Modern CSS with minimal redundancy
-- **Lightweight JavaScript**: Essential functionality only
+- **Efficient CSS**: Modern CSS with enhanced animations
+- **Lightweight JavaScript**: Essential functionality with dynamic effects
 - **Fast Loading**: No external dependencies except fonts
 
 ## 🛠️ Development
@@ -144,17 +146,19 @@ The website automatically adapts to different screen sizes:
 - Performance optimizations
 - Cross-browser compatibility
 - Progressive enhancement
+- Enhanced particle systems
+- Interactive animations
 
 ## 📞 Support
 
 For questions or support:
-- **Email**: info@kneecare.com
-- **Phone**: 1-800-KNEE-CARE
+- **Email**: info@jointhealth.com
+- **Phone**: 1-800-JOINT-HEALTH
 - **Hours**: Mon-Fri: 9AM-6PM EST
 
 ## 📄 License
 
-This project is created for educational and informational purposes. The content is designed to provide general information about knee osteoarthritis and should not replace professional medical advice.
+This project is created for educational and informational purposes. The content is designed to provide general information about joint health and should not replace professional medical advice.
 
 ## 🤝 Contributing
 
